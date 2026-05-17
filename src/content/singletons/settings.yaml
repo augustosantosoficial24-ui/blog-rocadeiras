@@ -1,8 +1,8 @@
-siteName: CNX Agency
+siteName: Roçadeira Top
 colorScheme: light
 siteMode: blog
 aiProvider: gemini
-aiApiKey: AIzaSyBaKz1j9p4ts84kmWeSN7p5dhRsSTlnKkU
+aiApiKey: ""
 pexelsApiKey: ""
 canonicalUrl: ""
 companyPhone: ""
@@ -10,8 +10,8 @@ companyWhatsapp: ""
 generateSitemap: true
 generateRobots: true
 robotsDisallow:
-  - /admin
-  - /api
+- /admin
+- /api
 blogPermalinkStructure: postname
 blogUrlPrefix: blog
 autoUpdateEnabled: false

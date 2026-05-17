@@ -1,43 +1,46 @@
-heroTitle: Sobre o Escolha na Real
-heroSubtitle: Um blog focado em análises, comparativos e guias de compra para ajudar você a escolher melhor antes de gastar seu dinheiro.
-missionTitle: Por Que Existe Este Blog
-missionDescription: Ajudar pessoas a comprar melhor, evitando erros comuns e escolhendo produtos com base em informação clara, comparações e custo-benefício.
+heroTitle: Sobre o Roçadeira Top
+heroSubtitle: Seu guia definitivo de roçadeiras — do quintal de casa ao serviço profissional.
+missionTitle: Por Que Este Blog Existe
+missionDescription: Ajudar você a escolher a roçadeira certa sem gastar mais do que precisa. Reviews baseados em especificações reais, comparativos sinceros e foco total em custo-benefício.
 visionTitle: O Que Você Vai Encontrar
-visionDescription: Conteúdos diretos ao ponto com análises, comparativos, rankings e guias práticos para facilitar sua decisão de compra em diferentes categorias.
+visionDescription: Reviews detalhados de roçadeiras a gasolina e elétrica, comparativos entre as marcas mais vendidas (Husqvarna, Stihl, Vulcan, Trapp, Tramontina), guias de compra por tipo de uso e dicas de manutenção.
 valuesTitle: Princípios
 values:
-  - icon: 🎯
-    title: Clareza
-    description: Conteúdo direto ao ponto, sem enrolação ou linguagem complicada.
-  - icon: 🔎
-    title: Transparência
-    description: Mostramos pontos positivos e negativos de cada produto.
-  - icon: 💸
-    title: "Custo-benefício "
-    description: Foco em indicar produtos que realmente valem o investimento.
+- icon: 🔍
+  title: Profundidade
+  description: Reviews com RPM, potência, peso, consumo e comparativo real — nada de copy genérica.
+- icon: ✅
+  title: Sinceridade
+  description: Mostramos prós e contras de cada roçadeira. Nenhuma é perfeita, e a gente diz isso.
+- icon: 💰
+  title: Custo-Benefício
+  description: A roçadeira mais cara nem sempre é a melhor. Indicamos o que vale pelo preço.
 teamTitle: O Autor
 teamMembers:
-  - name: Escolha na Real
-    role: Especialista em Análise de Produtos
-    bio: Criador do Escolha na Real, focado em analisar produtos, comparar opções e simplificar decisões de compra. O objetivo é ajudar você a escolher melhor sem perder tempo pesquisando.
-    photo: https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&auto=format
+- name: Roçadeira Top
+  role: Especialista em Roçadeiras e Equipamentos
+  bio: Criador do Roçadeira Top, focado em analisar roçadeiras, comparar modelos e simplificar sua decisão de compra. Testamos especificações, consultamos quem usa e entregamos o veredito.
+  photo: https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&auto=format
 aboutText: |-
-  O Escolha na Real nasceu com um objetivo simples: ajudar pessoas a tomarem decisões melhores na hora de comprar qualquer produto.
-  Hoje, com tantas opções no mercado, escolher o produto certo pode ser confuso e até arriscado. Muitas vezes, você acaba comprando algo caro que não entrega o que promete.
-  Foi pensando nisso que criamos este blog. Aqui você encontra análises detalhadas, comparativos diretos e guias de compra baseados em pesquisa de mercado, especificações técnicas e avaliações reais de usuários.
-  Nosso foco é facilitar sua decisão e mostrar, de forma clara, o que realmente vale a pena.
+  O Roçadeira Top nasceu porque a gente cansou de ver reviews de roçadeira que prometiam "testes reais" mas entregavam texto genérico.
+
+  Comprar uma roçadeira não é barato — um modelo profissional custa de R$2.000 a R$5.000. E a decisão fica mais difícil quando todo site repete a mesma coisa sem profundidade.
+
+  Aqui é diferente. Cada review tem especificações técnicas reais, comparativo lado a lado e um veredito honesto. Se a Husqvarna é melhor pra profissional, a gente diz. Se a Tramontina resolve pro quintal, a gente diz. Sem frescura.
+
+  Nosso foco é facilitar sua decisão e mostrar, de forma clara, qual roçadeira vale o investimento pro SEU uso.
 aboutStats:
-  - number: 50+
-    label: "Produtos Analisado "
-differentialsTitle: Por que confiar no Escolha na Real?
+- number: 30+
+  label: "Roçadeiras Analisadas"
+differentialsTitle: Por que confiar no Roçadeira Top?
 differentials:
-  - Conteúdo direto e fácil de entender
-  - Comparativos que realmente ajudam na decisão
-  - Foco em custo-benefício
-  - Sem promessas exageradas
-  - Atualizações constantes
-  - Indicações claras de compra
-ctaTitle: Quer escolher melhor antes de comprar?
-ctaDescription: Veja nossos guias e comparativos atualizados com as melhores opções do mercado.
+- Reviews com dados técnicos reais (RPM, CC, potência, peso)
+- Comparativos lado a lado entre modelos
+- Foco em custo-benefício por tipo de uso
+- Sem promessas exageradas — dizemos os contras também
+- Atualizações anuais com novos modelos
+- Links verificados pra compra segura
+ctaTitle: Quer escolher a roçadeira certa?
+ctaDescription: Veja nossos reviews e comparativos atualizados com as melhores roçadeiras de 2026.
 ctaButtonText: Ver Reviews
 ctaButtonUrl: blog

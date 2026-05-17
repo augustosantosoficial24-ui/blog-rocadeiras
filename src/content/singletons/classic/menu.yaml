@@ -1,20 +1,24 @@
 logoType: text
-logoText: ESCOLHA NA REAL
+logoText: ROÇADEIRA TOP
 logoImage: ""
 items:
-  - label: Home
-    href: /
-    icon: 🏠
-    target: _self
-  - label: Sobre
-    href: /sobre
-    icon: 📄
-    target: _self
-  - label: Blog
-    href: /blog
-    icon: 📝
-    target: _self
-  - label: Contato
-    href: /contato
-    icon: 📧
-    target: _self
+- label: Home
+  href: /
+  icon: 🏠
+  target: _self
+- label: Reviews
+  href: /blog
+  icon: 🔍
+  target: _self
+- label: Gasolina
+  href: /blog
+  icon: ⛽
+  target: _self
+- label: Elétrica
+  href: /blog
+  icon: ⚡
+  target: _self
+- label: Sobre
+  href: /sobre
+  icon: 📄
+  target: _self

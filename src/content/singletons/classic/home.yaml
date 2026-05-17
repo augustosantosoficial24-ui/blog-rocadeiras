@@ -1,44 +1,44 @@
-heroBadge: "Reviews Sinceros & Testes Reais"
-heroTitle: "Os Melhores Produtos para Comprar em 2026"
-heroSubtitle: "Reviews detalhados, comparativos e guias completos de ferramentas, equipamentos de construção e produtos de alto valor. Escolha com segurança e custo-benefício."
-heroCtaText: "Ver Guias de Compra"
+heroBadge: "🆕 Atualizado 2026"
+heroTitle: "As Melhores Roçadeiras de 2026"
+heroSubtitle: "Reviews sinceros, comparativos e guias de compra de roçadeiras a gasolina, elétricas e profissionais. Escolha com segurança e custo-benefício."
+heroCtaText: "Ver Reviews"
 heroCtaUrl: /blog
 heroImage: ""
 socialProofTitle: ""
 clientLogos: []
-aboutTitle: "Sobre o Escolha na Real"
-aboutSubtitle: "Informação clara para decisões melhores."
+aboutTitle: "Sobre o Roçadeira Top"
+aboutSubtitle: "Sua referência antes de comprar."
 aboutContent: |-
-  O Escolha na Real é um site especializado em análises, comparativos e guias de compra de produtos de alto valor — roçadeiras, motosserras, geradores, betoneiras e equipamentos profissionais.
+  O Roçadeira Top é o site especializado em reviews e comparativos de roçadeiras — da doméstica à profissional.
 
-  Nosso objetivo é ajudar você a escolher os melhores produtos com base em pesquisa de mercado, especificações técnicas e avaliação de usuários reais.
+  Nosso objetivo é ajudar você a escolher a melhor roçadeira com base em especificações técnicas reais, análise de desempenho e avaliações de quem já usa.
 
-  Aqui você encontra conteúdos claros e diretos ao ponto, focados em:
-  ✔️ Custo-benefício
-  ✔️ Comparação entre modelos
-  ✔️ Pontos positivos e negativos
-  ✔️ Indicação de compra com links verificados
+  Aqui você encontra:
+  ✔️ Reviews detalhados com prós e contras
+  ✔️ Comparativos lado a lado entre modelos
+  ✔️ Guias de compra por tipo de uso
+  ✔️ Links verificados para compra segura
 aboutImage: ""
 aboutStats:
-  - number: "50+"
-    label: Produtos Analisados
-  - number: "100%"
-    label: Reviews Sinceros
-  - number: "< 1s"
-    label: Tempo de Carregamento
+- number: "30+"
+  label: Roçadeiras Analisadas
+- number: "100%"
+  label: Reviews Sinceros
+- number: "< 1s"
+  label: Tempo de Carregamento
 servicesTitle: "O Que Você Vai Encontrar"
-servicesSubtitle: "Conteúdo direto ao ponto para te ajudar a escolher melhor."
+servicesSubtitle: "Conteúdo direto ao ponto pra te ajudar a escolher melhor."
 services:
-  - title: "Reviews Detalhados"
-    description: "Análises completas com base em especificações e avaliações reais de usuários."
-    icon: "⚡"
-    url: /blog
-  - title: "Comparativos"
-    description: "Comparação direta entre produtos para facilitar sua escolha."
-    icon: "🚀"
-    url: /blog
-  - title: "Guia de Preços"
-    description: "Os melhores produtos dentro de cada faixa de preço — do residencial ao profissional."
-    icon: "💰"
-    url: /blog
+- title: "Reviews Detalhados"
+  description: "Análises completas com especificações técnicas, prós, contras e veredito final."
+  icon: "🔍"
+  url: /blog
+- title: "Comparativos"
+  description: "Husqvarna vs Stihl? Gasolina vs Elétrica? Comparamos lado a lado pra você."
+  icon: "⚖️"
+  url: /blog
+- title: "Guias de Compra"
+  description: "Do residencial ao profissional — encontre a roçadeira certa pro seu uso e bolso."
+  icon: "💰"
+  url: /blog
 featuredPostsLayout: single

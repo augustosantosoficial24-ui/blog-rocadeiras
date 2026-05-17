@@ -1,32 +1,34 @@
-siteName: Escolha na Real
-copyright: "© 2026 Escolha na Real. Todos os direitos reservados."
-description: Reviews sinceros, comparativos e guias de compra para você escolher com segurança e custo-benefício.
+siteName: Roçadeira Top
+copyright: "© 2026 Roçadeira Top. Todos os direitos reservados."
+description: Reviews sinceros, comparativos e guias de compra de roçadeiras. Escolha com segurança e custo-benefício.
 columns:
-  - title: Navegação
-    links:
-      - label: Home
-        href: /
-      - label: Blog
-        href: /blog
-      - label: Sobre
-        href: /sobre
-      - label: Contato
-        href: /contato
-  - title: Categorias
-    links:
-      - label: Ferramentas
-        href: /blog
-      - label: Jardim e Paisagismo
-        href: /blog
-      - label: Construção
-        href: /blog
-  - title: Legal
-    links:
-      - label: Política de Privacidade
-        href: /privacidade
-      - label: Termos de Uso
-        href: /termos
+- title: Navegação
+  links:
+  - label: Home
+    href: /
+  - label: Reviews
+    href: /blog
+  - label: Sobre
+    href: /sobre
+  - label: Contato
+    href: /contato
+- title: Categorias
+  links:
+  - label: Roçadeiras a Gasolina
+    href: /blog
+  - label: Roçadeiras Elétricas
+    href: /blog
+  - label: Roçadeiras Profissionais
+    href: /blog
+- title: Legal
+  links:
+  - label: Política de Privacidade
+    href: /privacidade
+  - label: Política de Afiliados
+    href: /afiliados
+  - label: Termos de Uso
+    href: /termos
 socialLinks:
-  - platform: Instagram
-    url: https://instagram.com
-    icon: 📸
+- platform: YouTube
+  url: https://youtube.com
+  icon: 🎥
