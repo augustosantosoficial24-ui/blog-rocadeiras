@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "geradorresidencial.com.br"
+        }
+      ],
+      "destination": "https://www.escolhanareal.com.br/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.geradorresidencial.com.br"
+        }
+      ],
+      "destination": "https://www.escolhanareal.com.br/:path*",
+      "permanent": true
+    }
+  ]
+}

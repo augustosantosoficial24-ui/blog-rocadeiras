@@ -1,0 +1,58 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "CNX CMS"
+    },
+    {
+      "path": "src",
+      "name": "Source"
+    },
+    {
+      "path": "src/pages",
+      "name": "Pages"
+    },
+    {
+      "path": "src/components",
+      "name": "Components"
+    },
+    {
+      "path": "src/utils",
+      "name": "Utils"
+    }
+  ],
+  "settings": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "livePreview.portNumber": 4321
+  },
+  "launch": {
+    "version": "0.2.0",
+    "compounds": [
+      {
+        "name": "Dev: Full Stack",
+        "configurations": ["Dev Server", "Open Preview"],
+        "stopAll": true
+      }
+    ],
+    "configurations": [
+      {
+        "name": "Dev Server",
+        "type": "node",
+        "request": "launch",
+        "runtimeExecutable": "bun",
+        "runtimeArgs": ["dev"],
+        "cwd": "${workspaceFolder}",
+        "console": "integratedTerminal",
+        "internalConsoleOptions": "neverOpen"
+      },
+      {
+        "name": "Open Preview",
+        "type": "livePreview",
+        "request": "launch",
+        "url": "http://localhost:4321"
+      }
+    ]
+  }
+}

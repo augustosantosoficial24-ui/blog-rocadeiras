@@ -1,0 +1,32 @@
+siteName: Escolha na Real
+copyright: "© 2026 Escolha na Real. Todos os direitos reservados."
+description: Reviews sinceros, comparativos e guias de compra para você escolher com segurança e custo-benefício.
+columns:
+  - title: Navegação
+    links:
+      - label: Home
+        href: /
+      - label: Blog
+        href: /blog
+      - label: Sobre
+        href: /sobre
+      - label: Contato
+        href: /contato
+  - title: Categorias
+    links:
+      - label: Ferramentas
+        href: /blog
+      - label: Jardim e Paisagismo
+        href: /blog
+      - label: Construção
+        href: /blog
+  - title: Legal
+    links:
+      - label: Política de Privacidade
+        href: /privacidade
+      - label: Termos de Uso
+        href: /termos
+socialLinks:
+  - platform: Instagram
+    url: https://instagram.com
+    icon: 📸

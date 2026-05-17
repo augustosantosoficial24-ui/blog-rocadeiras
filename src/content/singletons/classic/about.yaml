@@ -1,0 +1,43 @@
+heroTitle: Sobre o Escolha na Real
+heroSubtitle: Um blog focado em análises, comparativos e guias de compra para ajudar você a escolher melhor antes de gastar seu dinheiro.
+missionTitle: Por Que Existe Este Blog
+missionDescription: Ajudar pessoas a comprar melhor, evitando erros comuns e escolhendo produtos com base em informação clara, comparações e custo-benefício.
+visionTitle: O Que Você Vai Encontrar
+visionDescription: Conteúdos diretos ao ponto com análises, comparativos, rankings e guias práticos para facilitar sua decisão de compra em diferentes categorias.
+valuesTitle: Princípios
+values:
+  - icon: 🎯
+    title: Clareza
+    description: Conteúdo direto ao ponto, sem enrolação ou linguagem complicada.
+  - icon: 🔎
+    title: Transparência
+    description: Mostramos pontos positivos e negativos de cada produto.
+  - icon: 💸
+    title: "Custo-benefício "
+    description: Foco em indicar produtos que realmente valem o investimento.
+teamTitle: O Autor
+teamMembers:
+  - name: Escolha na Real
+    role: Especialista em Análise de Produtos
+    bio: Criador do Escolha na Real, focado em analisar produtos, comparar opções e simplificar decisões de compra. O objetivo é ajudar você a escolher melhor sem perder tempo pesquisando.
+    photo: https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&auto=format
+aboutText: |-
+  O Escolha na Real nasceu com um objetivo simples: ajudar pessoas a tomarem decisões melhores na hora de comprar qualquer produto.
+  Hoje, com tantas opções no mercado, escolher o produto certo pode ser confuso e até arriscado. Muitas vezes, você acaba comprando algo caro que não entrega o que promete.
+  Foi pensando nisso que criamos este blog. Aqui você encontra análises detalhadas, comparativos diretos e guias de compra baseados em pesquisa de mercado, especificações técnicas e avaliações reais de usuários.
+  Nosso foco é facilitar sua decisão e mostrar, de forma clara, o que realmente vale a pena.
+aboutStats:
+  - number: 50+
+    label: "Produtos Analisado "
+differentialsTitle: Por que confiar no Escolha na Real?
+differentials:
+  - Conteúdo direto e fácil de entender
+  - Comparativos que realmente ajudam na decisão
+  - Foco em custo-benefício
+  - Sem promessas exageradas
+  - Atualizações constantes
+  - Indicações claras de compra
+ctaTitle: Quer escolher melhor antes de comprar?
+ctaDescription: Veja nossos guias e comparativos atualizados com as melhores opções do mercado.
+ctaButtonText: Ver Reviews
+ctaButtonUrl: blog
