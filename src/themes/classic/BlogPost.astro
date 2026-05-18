@@ -21,50 +21,9 @@ interface Props {
 const { post, author, Content, themeId, layoutType = 'main', readingTimeMinutes } = Astro.props;
 const Layout = layoutType === 'local' ? LocalLayout : MainLayout;
 const pageTitle = post.data.metaTitle || post.data.title;
-
-const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.escolhanareal.com.br';
-const postUrl = `${siteUrl}/blog/${post.data.slug}`;
-const postImage = post.data.thumbnail || post.data.metaImage || '';
-const postDate = post.data.publishedDate || '';
-
-const articleSchema = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": post.data.title,
-  "description": post.data.metaDescription || '',
-  "image": postImage,
-  "datePublished": postDate,
-  "dateModified": postDate,
-  "author": author ? {
-    "@type": "Person",
-    "name": author.data.name,
-    "url": `${siteUrl}/authors/${author.id}`
-  } : undefined,
-  "publisher": {
-    "@type": "Organization",
-    "name": "Escolha na Real",
-    "url": siteUrl
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": postUrl
-  }
-};
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": siteUrl },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${siteUrl}/blog` },
-    { "@type": "ListItem", "position": 3, "name": post.data.title, "item": postUrl }
-  ]
-};
 ---
 
 <Layout title={pageTitle}>
-<script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
-<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     
     <!-- HERO SECTION -->
     <section class="relative min-h-[50vh] flex items-center justify-center pt-24 md:pt-32 overflow-hidden">
@@ -183,7 +142,9 @@ const breadcrumbSchema = {
                                 {author.data.role && (
                                     <p class="text-primary mb-4 font-semibold">{author.data.role}</p>
                                 )}
-                                <p class="text-lg mb-6 italic leading-relaxed" style="color: var(--blog-text-muted);">"{author.data.bio}"</p>
+                                {author.data.bio && (
+                                    <p class="text-lg mb-6 italic leading-relaxed" style="color: var(--blog-text-muted);">"{author.data.bio}"</p>
+                                )}
                                 <a 
                                     href={`/authors/${author.id}`} 
                                     class="inline-flex items-center gap-2 px-6 py-3 bg-primary/20 text-primary border border-primary/30 rounded-xl font-bold hover:bg-primary hover:text-white transition-all"

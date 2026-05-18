@@ -1,7 +1,7 @@
 {
-  "name": "blog-rocadeiras",
+  "name": "cnx",
   "type": "module",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "scripts": {
     "dev": "ulimit -n 65536 2>/dev/null || true; bun run astro dev",
     "prebuild": "bun run scripts/ensure-workflow.ts",
@@ -47,6 +47,7 @@
     "driver.js": "^1.4.0",
     "fast-xml-parser": "^5.3.5",
     "gray-matter": "^4.0.3",
+    "is-inside-container": "^1.0.0",
     "js-yaml": "^4.1.1",
     "marked": "^17.0.1",
     "react": "^19.2.4",
